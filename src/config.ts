@@ -5,7 +5,7 @@
  * You can also override it via the `VITE_NEW_BIRTHDAY_URL` environment variable.
  */
 export const NEW_BIRTHDAY_URL =
-  import.meta.env.VITE_NEW_BIRTHDAY_URL || 'for-my-sama.vercel.app';
+  import.meta.env.VITE_NEW_BIRTHDAY_URL || 'https://for-my-sama.vercel.app';
 
 export const GATEWAY_COPY = {
   opening: {
